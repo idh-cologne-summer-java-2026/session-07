@@ -1,8 +1,6 @@
 package idh.java;
 
-import java.util.Iterator;
-
-public class Course implements Iterable<Student> {
+public class Course {
 	Student[] members;
 
 	int nextPosition = 0;
@@ -60,8 +58,4 @@ public class Course implements Iterable<Student> {
 
 	}
 
-	@Override
-	public Iterator<Student> iterator() {
-		return new StudentIterator(this);
-	}
 }
